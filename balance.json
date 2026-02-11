@@ -1,0 +1,29 @@
+{
+  "rounded_target_count": 1700,
+  "categories": {
+    "Apple_Black_rot": {
+      "augmentations_needed": 1080
+    },
+    "Apple_healthy": {
+      "augmentations_needed": 60
+    },
+    "Apple_rust": {
+      "augmentations_needed": 1425
+    },
+    "Apple_scab": {
+      "augmentations_needed": 1071
+    },
+    "Grape_Black_rot": {
+      "augmentations_needed": 522
+    },
+    "Grape_Esca": {
+      "augmentations_needed": 318
+    },
+    "Grape_healthy": {
+      "augmentations_needed": 1278
+    },
+    "Grape_spot": {
+      "augmentations_needed": 625
+    }
+  }
+}
